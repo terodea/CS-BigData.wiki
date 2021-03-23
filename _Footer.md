@@ -1,1 +1,1 @@
-Akshay Terode
+**Akshay** Terode (he/him)
