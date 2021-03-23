@@ -1,1 +1,1 @@
-**Akshay** Terode (he/him)
+**Akshay** **Terode** (he/him)
