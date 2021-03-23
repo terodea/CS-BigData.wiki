@@ -1,2 +1,1 @@
-SQL
-S-Q-L, /ˈsiːkwəl/ "sequel"
+Akshay Terode
